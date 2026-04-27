@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>High Risk Empire</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game">
+
+    <div class="top">
+        <h1>High Risk Empire</h1>
+        <p>Build. Risk. Dominate.</p>
+    </div>
+
+    <div class="money-card">
+        <span>Net Worth</span>
+        <h2 id="money">$0</h2>
+        <p id="income">$0/sec</p>
+        <p id="prestigeInfo">Prestige Points: 0 | Bonus: x1.00</p>
+    </div>
+
+    <button id="clickBtn">💰 Make Deal</button>
+
+    <div class="boost-card">
+        <button onclick="watchAd()">🎥 Watch Ad — x5 Click Boost</button>
+        <p id="boostTimer"></p>
+    </div>
+
+    <div class="boost-card">
+        <button onclick="overdrive()">🔥 OVERDRIVE — x10 for 15s</button>
+        <p id="overdriveTimer"></p>
+    </div>
+
+    <div class="boost-card">
+        <button onclick="claimDaily()">🎁 Daily Reward</button>
+        <p id="dailyInfo">Daily reward ready</p>
+    </div>
+
+    <div id="eventBox" class="event hidden">
+        <h3 id="eventTitle"></h3>
+        <p id="eventText"></p>
+        <button onclick="handleEventSafe()">Play Safe</button>
+        <button onclick="handleEventRisk()">Take Risk</button>
+        <button onclick="avoidLossAd()">🎥 Avoid Loss</button>
+    </div>
+
+    <h2>Businesses</h2>
+    <div id="businessList" class="business-list"></div>
+
+    <button class="reset" onclick="prestige()">Prestige — Reset + Bonus</button>
+    <button class="reset" onclick="resetGame()">Reset Save</button>
+
+</div>
+
+<div id="offlinePopup" class="popup hidden">
+    <div class="popup-box">
+        <h2>💰 Offline Earnings</h2>
+        <p id="offlineText"></p>
+        <button onclick="claimOffline()">Collect</button>
+        <button onclick="doubleOffline()">🎥 x2 Reward</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

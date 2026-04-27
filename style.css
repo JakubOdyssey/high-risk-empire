@@ -1,0 +1,274 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at top, #1a1a1a, #050505);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.game {
+    max-width: 430px;
+    margin: 0 auto;
+    padding: 18px;
+    min-height: 100vh;
+}
+
+.top h1 {
+    margin: 10px 0 5px;
+    font-size: 30px;
+}
+
+.top p {
+    margin: 0 0 18px;
+    color: #aaa;
+}
+
+.money-card {
+    background: linear-gradient(135deg, #181818, #101010);
+    border: 1px solid #2d2d2d;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    margin-bottom: 18px;
+}
+
+.money-card span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+#money {
+    font-size: 40px;
+    margin: 10px 0;
+    color: #f5c542;
+}
+
+#income {
+    color: #5ee087;
+    margin: 0;
+}
+
+#prestigeInfo {
+    color: #9aa0ff;
+    font-size: 13px;
+    margin: 8px 0 0;
+}
+
+#clickBtn {
+    width: 100%;
+    padding: 22px;
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #f5c542, #c8901f);
+    color: #111;
+    border: none;
+    border-radius: 18px;
+    margin-bottom: 14px;
+    cursor: pointer;
+}
+
+button {
+    cursor: pointer;
+}
+
+.boost-card {
+    background: #111;
+    border: 1px solid #252525;
+    border-radius: 18px;
+    padding: 14px;
+    margin-bottom: 14px;
+}
+
+.boost-card button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #222;
+    color: white;
+    font-weight: bold;
+}
+
+#boostTimer,
+#overdriveTimer,
+#dailyInfo {
+    color: #f5c542;
+    margin: 10px 0 0;
+    font-size: 13px;
+}
+
+.business-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.business {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: left;
+}
+
+.business-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.business h3 {
+    margin: 0;
+}
+
+.business p {
+    color: #aaa;
+    margin: 8px 0;
+}
+
+.business button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 14px;
+    background: #f5c542;
+    color: #111;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #222;
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f5c542, #ffd86b);
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.event {
+    background: linear-gradient(135deg, #291111, #111);
+    border: 1px solid #6b2a2a;
+    border-radius: 18px;
+    padding: 15px;
+    margin: 18px 0;
+}
+
+.event h3 {
+    margin-top: 0;
+    color: #ff6b6b;
+}
+
+.event button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    margin: 5px 0;
+    background: #222;
+    color: white;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.reset {
+    width: 100%;
+    margin-top: 12px;
+    background: transparent;
+    color: #777;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 12px 15px;
+}
+
+.floating-text {
+    position: absolute;
+    color: #f5c542;
+    font-weight: bold;
+    pointer-events: none;
+    animation: floatUp 1s ease-out forwards;
+    z-index: 999;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-45px) scale(1.2);
+    }
+}
+
+.boost-active {
+    color: #00ffcc !important;
+    font-weight: bold;
+    animation: pulse 1s infinite;
+}
+
+.overdrive-active {
+    color: #ff4d4d !important;
+    font-weight: bold;
+    animation: pulse 0.6s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.4; }
+    100% { opacity: 1; }
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    z-index: 1000;
+}
+
+.popup-box {
+    background: #111;
+    border: 1px solid #333;
+    padding: 22px;
+    border-radius: 22px;
+    text-align: center;
+    max-width: 360px;
+    width: 100%;
+}
+
+.popup-box h2 {
+    margin-top: 0;
+}
+
+.popup-box button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #f5c542;
+    color: #111;
+    font-weight: bold;
+}
